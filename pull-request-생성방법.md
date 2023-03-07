@@ -13,6 +13,8 @@
 
 - 작업내용은 상세할수록 좋습니다. 리뷰하는 사람들이 코드를 빠르게 이해할 수 있도록 도와야합니다.
 
+<br />
+
 ## 4. 풀리퀘 생성
 ![image](https://user-images.githubusercontent.com/97277365/223288916-83c8b5a9-7ef1-4de2-bda4-1de8b76b2d96.png)
 - create pull request를 누르기 전에 
