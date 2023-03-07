@@ -5,6 +5,9 @@
 
 ## 2. contribute를 누른 후 open pull request 클릭
 ![image](https://user-images.githubusercontent.com/97277365/223288480-6d0af5cb-27e9-4513-bec2-c1135c653e19.png)
+![image](https://user-images.githubusercontent.com/97277365/223329521-5bbc3c3b-2e66-4a64-a842-f10381cba1fa.png)
+
+- 작업 브랜치와 대상 브랜치를 꼭 확인해야합니다!!
 
 <br />
 
