@@ -20,7 +20,7 @@
 
 ## 예시  
 
-```
+```javascript
 git commit -m "feat: 로그인 컴포넌트 작성"
 
 git commit -m "fix: 로그인 컴포넌트 오작동 해결"
