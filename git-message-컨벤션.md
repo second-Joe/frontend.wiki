@@ -22,9 +22,12 @@
 
 ```
 git commit -m "feat: 로그인 컴포넌트 작성"
+
 git commit -m "fix: 로그인 컴포넌트 오작동 해결"
+
 // 기능이 같지만 코드만 변경된거면 refactor  기능과 코드가 수정되면 fix
+
 git commit -m "refactor: 로그인 컴포넌트 반복되는 코드 삭제"
-...
+
 ```
 
